@@ -543,7 +543,12 @@ a.a-chip, button.a-chip, .a-chip[data-pulsable] { box-shadow: var(--n-xs); curso
   opacity: 0; transform: scale(.5);
   transition: opacity var(--mov-rapido), transform var(--mov-rapido);
 }
-.a-interruptor input:checked + .pista { border-color: var(--p-success-700); }
+/* Encendida, la pista es un relleno plano, como la casilla marcada. El
+   hundido gris y blanco es la sombra del lienzo: sobre el verde lo
+   ensuciaba y dejaba el filete success-700 como un aro (1.23 contra la
+   pista: no delimitaba nada). El filete toma el color del relleno y se
+   conserva el 1px para que la pista no cambie de tamano entre estados. */
+.a-interruptor input:checked + .pista { border-color: var(--p-success-500); box-shadow: none; }
 .a-interruptor input:checked + .pista .pulgar::after { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
