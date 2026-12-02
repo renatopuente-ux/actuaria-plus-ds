@@ -654,9 +654,9 @@ a.a-chip, button.a-chip, .a-chip[data-pulsable] { box-shadow: var(--n-xs); curso
 
 /* ── Grupo de campo · .a-grupo ────────────────────────────────────────
    Campo con afijo: «%», «EUR», «anos». El afijo INFORMA, asi que va
-   plano, opaco y sin cursor; el que se escribe es el campo, que
-   conserva su hundido. Separarlos asi evita el error tipico de
-   maquetar el afijo como si fuera un boton. */
+   plano, sin caja y sin cursor, dentro del mismo pozo que el campo: un
+   filete de 1px lo separa del valor. Una caja propia tapaba el hundido
+   del grupo y se leia como un parche, o como un boton. */
 .a-grupo {
   display: inline-flex;
   align-items: stretch;
@@ -677,14 +677,19 @@ a.a-chip, button.a-chip, .a-chip[data-pulsable] { box-shadow: var(--n-xs); curso
 .a-grupo .afijo {
   display: grid; place-items: center;
   padding: 0 var(--e-3);
-  background: var(--p-light);
+  position: relative;
+  background: transparent;
   color: var(--txt-debil);
   font: var(--t-ui-sm);
   cursor: default; user-select: none;
   white-space: nowrap;
 }
-.a-grupo .afijo:first-child { border-radius: var(--r-md) 0 0 var(--r-md); }
-.a-grupo .afijo:last-child  { border-radius: 0 var(--r-md) var(--r-md) 0; }
+.a-grupo .afijo::after {
+  content: ""; position: absolute; top: 8px; bottom: 8px; width: 1px;
+  background: var(--p-sup-4);
+}
+.a-grupo .afijo:first-child::after { right: 0; }
+.a-grupo .afijo:last-child::after  { left: 0; }
 .a-grupo--num input { text-align: right; font-variant-numeric: tabular-nums; }
 
 /* ── Segmentado · .a-segmentado ───────────────────────────────────────

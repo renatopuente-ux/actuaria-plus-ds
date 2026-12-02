@@ -746,7 +746,7 @@
       "tipo": "atomo",
       "clase": ".a-grupo",
       "instancia_de": null,
-      "resumen": "Campo con un afijo fijo: la unidad, la divisa o un prefijo. El afijo informa, así que va plano, opaco y sin cursor; el que se escribe sigue siendo el campo.",
+      "resumen": "Campo con un afijo fijo: la unidad, la divisa o un prefijo. El afijo informa, así que va plano, sin caja y sin cursor, separado del valor por un filete; el que se escribe sigue siendo el campo.",
       "usar_cuando": [
         "La unidad es fija y no la elige el usuario",
         "Evita repetir la unidad en la etiqueta y en la ayuda",
