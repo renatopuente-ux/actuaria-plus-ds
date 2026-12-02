@@ -1087,7 +1087,8 @@
       "nunca": [
         "Alinear números a la izquierda: impide comparar magnitudes",
         "Cabecera ordenable como <div> con onclick",
-        "Acciones de fila con el mismo aria-label en todas"
+        "Acciones de fila con el mismo aria-label en todas",
+        "Poner el estado de la fila en un chip: va como punto de estado, .a-estado"
       ],
       "ejemplo": "<th scope=\"col\" aria-sort=\"descending\">\n  <button class=\"orden\">Provisión <svg>...</svg></button>\n</th>\n<td class=\"num\">4 182 900</td>",
       "requisitos": [],

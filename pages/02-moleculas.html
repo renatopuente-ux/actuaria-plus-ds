@@ -243,26 +243,26 @@
           </tr></thead>
           <tbody>
             <tr><td>PL-00412</td><td>Mutua del Sur</td><td class="num">4 182 900</td>
-                <td><span class="a-chip a-chip--ok">Vigente</span></td>
+                <td><span class="a-estado a-estado--ok"><span class="a-punto"></span>Vigente</span></td>
                 <td><span class="acciones"><button class="a-icono a-icono--sm" aria-label="Ver detalle de PL-00412"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 10S5.5 5 10 5s7.5 5 7.5 5-3 5-7.5 5-7.5-5-7.5-5Z"/><circle cx="10" cy="10" r="2"/></svg></button></span></td></tr>
             <tr><td>PL-00413</td><td>Caja Andina</td><td class="num">918 450</td>
-                <td><span class="a-chip a-chip--aviso">Pendiente</span></td>
+                <td><span class="a-estado a-estado--aviso"><span class="a-punto"></span>Pendiente</span></td>
                 <td><span class="acciones"><button class="a-icono a-icono--sm" aria-label="Ver detalle de PL-00413"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 10S5.5 5 10 5s7.5 5 7.5 5-3 5-7.5 5-7.5-5-7.5-5Z"/><circle cx="10" cy="10" r="2"/></svg></button></span></td></tr>
             <tr><td>PL-00414</td><td>Previsión Norte</td><td class="num">62 008</td>
-                <td><span class="a-chip a-chip--error">Vencida</span></td>
+                <td><span class="a-estado a-estado--error"><span class="a-punto"></span>Vencida</span></td>
                 <td><span class="acciones"><button class="a-icono a-icono--sm" aria-label="Ver detalle de PL-00414"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 10S5.5 5 10 5s7.5 5 7.5 5-3 5-7.5 5-7.5-5-7.5-5Z"/><circle cx="10" cy="10" r="2"/></svg></button></span></td></tr><tr><td>PL-00415</td><td>Aseguradora Austral</td><td class="num">1 204 330</td>
-                <td><span class="a-chip a-chip--ok">Vigente</span></td>
+                <td><span class="a-estado a-estado--ok"><span class="a-punto"></span>Vigente</span></td>
                 <td><span class="acciones"><button class="a-icono a-icono--sm" aria-label="Ver detalle de PL-00415"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 10S5.5 5 10 5s7.5 5 7.5 5-3 5-7.5 5-7.5-5-7.5-5Z"/><circle cx="10" cy="10" r="2"/></svg></button></span></td></tr><tr><td>PL-00416</td><td>Grupo Litoral</td><td class="num">88 790</td>
-                <td><span class="a-chip a-chip--aviso">Pendiente</span></td>
+                <td><span class="a-estado a-estado--aviso"><span class="a-punto"></span>Pendiente</span></td>
                 <td><span class="acciones"><button class="a-icono a-icono--sm" aria-label="Ver detalle de PL-00416"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 10S5.5 5 10 5s7.5 5 7.5 5-3 5-7.5 5-7.5-5-7.5-5Z"/><circle cx="10" cy="10" r="2"/></svg></button></span></td></tr><tr><td>PL-00417</td><td>Mutual Andes</td><td class="num">2 560 115</td>
-                <td><span class="a-chip a-chip--ok">Vigente</span></td>
+                <td><span class="a-estado a-estado--ok"><span class="a-punto"></span>Vigente</span></td>
                 <td><span class="acciones"><button class="a-icono a-icono--sm" aria-label="Ver detalle de PL-00417"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 10S5.5 5 10 5s7.5 5 7.5 5-3 5-7.5 5-7.5-5-7.5-5Z"/><circle cx="10" cy="10" r="2"/></svg></button></span></td></tr>
           </tbody>
         </table>
       </div>    </div>
     <div class="reglas">
       <div class="regla regla--si"><h3>Usar cuando</h3><ul><li>Hay que comparar valores entre filas</li><li>Las columnas numéricas van a la derecha y en cifras tabulares</li><li>Cada acción de fila nombra a qué fila pertenece</li></ul></div>
-      <div class="regla regla--no"><h3>Nunca</h3><ul><li>Alinear números a la izquierda: impide comparar magnitudes</li><li>Cabecera ordenable como <code>&lt;div&gt;</code> con <code>onclick</code></li><li>Acciones de fila con el mismo <code>aria-label</code> en todas</li></ul></div>
+      <div class="regla regla--no"><h3>Nunca</h3><ul><li>Alinear números a la izquierda: impide comparar magnitudes</li><li>Cabecera ordenable como <code>&lt;div&gt;</code> con <code>onclick</code></li><li>Acciones de fila con el mismo <code>aria-label</code> en todas</li><li>Poner el estado de la fila en un chip: va como punto de estado, <code>.a-estado</code></li></ul></div>
     </div>
     <pre class="codigo">&lt;th scope="col" aria-sort="descending"&gt;
   &lt;button class="orden"&gt;Provisión &lt;svg&gt;...&lt;/svg&gt;&lt;/button&gt;
