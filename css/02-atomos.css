@@ -773,19 +773,20 @@ a.a-chip, button.a-chip, .a-chip[data-pulsable] { box-shadow: var(--n-xs); curso
       var(--sup-hundida) calc(var(--relleno, 0%) + 7px) 100%);
   box-shadow: var(--n-in-sm);
 }
-/* pulgar: es un mando, asi que SOBRESALE */
+/* pulgar: es un mando, asi que SOBRESALE. Va en el tono del lienzo,
+   como el resto de botones; el aro navy es el que lo delimita. */
 .a-deslizador input[type="range"]::-webkit-slider-thumb {
   -webkit-appearance: none; appearance: none;
   width: 20px; height: 20px; margin-top: -7px;
   border-radius: var(--r-circle);
-  background: var(--sup-elevada);
+  background: var(--sup-app);
   border: 2px solid var(--p-navy);
   box-shadow: var(--n-xs);
 }
 .a-deslizador input[type="range"]::-moz-range-thumb {
   width: 20px; height: 20px; border: 2px solid var(--p-navy);
   border-radius: var(--r-circle);
-  background: var(--sup-elevada);
+  background: var(--sup-app);
   box-shadow: var(--n-xs);
 }
 .a-deslizador input[type="range"]:focus-visible { outline: 2px solid var(--p-azul); outline-offset: 4px; }
