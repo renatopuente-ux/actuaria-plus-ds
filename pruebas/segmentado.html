@@ -29,6 +29,7 @@
   .op-c .a-segmentado [role="radio"] { min-height: 38px; padding: 0 var(--e-5); box-shadow: var(--n-sm); }
   .op-c .a-segmentado [role="radio"]:hover { box-shadow: var(--n-md); }
   .op-c .a-segmentado [role="radio"][aria-checked="true"] { box-shadow: var(--n-in-sm); background: var(--sup-hundida); }
+  .op-d .a-segmentado { gap: 8px; padding: 5px; background: transparent; box-shadow: none; border: 1px solid var(--p-sup-4); }
 </style>
 </head>
 <body>
@@ -43,6 +44,8 @@
     <div class="a-segmentado" role="radiogroup" aria-label="Periodo, opción B"><button type="button" role="radio" aria-checked="true">Mes</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Trimestre</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Año</button></div></section>
   <section class="op op-c"><h2>C · Sin carril</h2><p>Sin el contenedor hundido: las opciones van sueltas sobre el lienzo, a 12 px. Alto 38 px.</p>
     <div class="a-segmentado" role="radiogroup" aria-label="Periodo, opción C"><button type="button" role="radio" aria-checked="true">Mes</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Trimestre</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Año</button></div></section>
+  <section class="op op-d"><h2>D · Contenedor plano</h2><p>Contenedor sin relieve: trazo gris de 1 px sobre el lienzo. Los botones conservan el neumorfismo. Alto 44 px.</p>
+    <div class="a-segmentado" role="radiogroup" aria-label="Periodo, opción D"><button type="button" role="radio" aria-checked="true">Mes</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Trimestre</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Año</button></div></section>
 </div>
 </body>
 </html>
