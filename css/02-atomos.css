@@ -699,13 +699,18 @@ a.a-chip, button.a-chip, .a-chip[data-pulsable] { box-shadow: var(--n-xs); curso
 
    La ley de relieve se aplica entera: inactivo SOBRESALE porque se
    puede pulsar, activo esta HUNDIDO porque ya se pulso. Dejar los
-   inactivos planos miente sobre su interactividad. */
+   inactivos planos miente sobre su interactividad.
+
+   EL CONTENEDOR ES PLANO: un trazo de 1px sobre el lienzo, sin pozo.
+   Hundido, con 3px de relleno y 3px entre opciones, las sombras de los
+   botones se pisaban entre si y contra el canto del pozo. El relieve
+   queda solo en lo que se pulsa. 5px + 1px de trazo y 8px entre
+   opciones: 44px de alto, el del campo. */
 .a-segmentado {
   display: inline-flex;
-  gap: 3px; padding: 3px;
+  gap: var(--e-2); padding: 5px;
+  border: 1px solid var(--p-sup-4);
   border-radius: var(--r-pill);
-  background: var(--sup-hundida);
-  box-shadow: var(--n-in-sm);
 }
 .a-segmentado [role="radio"] {
   min-height: 32px; padding: 0 var(--e-4);
