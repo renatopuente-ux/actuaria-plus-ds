@@ -440,12 +440,14 @@ input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; a
    panel: es lo mas rapido cuando el contenido ya esta en el DOM. Pero
    si cambiar de pestana dispara un recalculo, la automatica lanza uno
    por cada flecha que el usuario pulsa de paso. Para eso esta
-   data-activacion="manual": la flecha mueve el foco y Enter activa. */
+   data-activacion="manual": la flecha mueve el foco y Enter activa.
+
+   La lista es PLANA, como el contenedor del segmentado: trazo de 1px
+   sobre el lienzo, 5px de relleno y 8px entre pestanas. 44px de alto. */
 .m-pestanas__lista {
-  display: inline-flex; gap: 3px; padding: 3px;
+  display: inline-flex; gap: var(--e-2); padding: 5px;
+  border: 1px solid var(--p-sup-4);
   border-radius: var(--r-pill);
-  background: var(--sup-hundida);
-  box-shadow: var(--n-in-sm);
 }
 .m-pestanas__tab {
   min-height: 32px; padding: 0 var(--e-4);
