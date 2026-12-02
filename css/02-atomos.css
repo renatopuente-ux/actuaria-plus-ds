@@ -626,7 +626,9 @@ a.a-chip, button.a-chip, .a-chip[data-pulsable] { box-shadow: var(--n-xs); curso
   border: 0;
   border-radius: var(--r-md);
   margin: 3px;
-  background: var(--sup-elevada);
+  /* El tono del lienzo, como .a-icono: en blanco eran el unico boton
+     del sistema con otro relleno. */
+  background: var(--sup-app);
   box-shadow: var(--n-xs);
   color: var(--txt-medio);
   cursor: pointer;
