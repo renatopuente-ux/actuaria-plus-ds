@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Segmentado: alternativas</title>
+<link rel="stylesheet" href="../css/00-reset.css?v=e9a6c5a0">
+<link rel="stylesheet" href="../css/00b-fuentes.css?v=eaa7ce03">
+<link rel="stylesheet" href="../css/01-tokens.css?v=fd2a9269">
+<link rel="stylesheet" href="../css/02-atomos.css?v=17b2d8bf">
+<script src="../js/formulario.js?v=8c746630" defer></script>
+<style>
+  body { background: var(--sup-app); padding: 32px 40px; font: var(--t-ui); color: var(--txt-fuerte); }
+  h1 { font: 800 22px/1.2 Nunito, sans-serif; text-transform: uppercase; margin: 0 0 8px; }
+  .aviso { font: var(--t-ui-sm); color: var(--txt-medio); margin: 0 0 32px; max-width: 70ch; }
+  .hoja { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 430px)); gap: 40px 36px; }
+  .op h2 { font: 800 15px/1.2 Nunito, sans-serif; letter-spacing: .02em; text-transform: uppercase; margin: 0 0 4px; }
+  .op p { font: var(--t-ui-sm); color: var(--txt-medio); margin: 0 0 18px; min-height: 34px; }
+  .op .a-segmentado { max-width: 100%; }
+  @media (max-width: 600px) { body { padding: 24px 16px; } }
+
+  .op-a .a-segmentado { gap: 8px; padding: 6px; }
+
+  .op-b .a-segmentado { gap: 12px; padding: 8px; }
+  .op-b .a-segmentado [role="radio"] { padding: 0 var(--e-5); }
+
+  .op-c .a-segmentado { gap: 12px; padding: 0; background: transparent; box-shadow: none; }
+  .op-c .a-segmentado [role="radio"] { min-height: 38px; padding: 0 var(--e-5); box-shadow: var(--n-sm); }
+  .op-c .a-segmentado [role="radio"]:hover { box-shadow: var(--n-md); }
+  .op-c .a-segmentado [role="radio"][aria-checked="true"] { box-shadow: var(--n-in-sm); background: var(--sup-hundida); }
+</style>
+</head>
+<body>
+<h1>Segmentado: alternativas</h1>
+<p class="aviso">Página temporal de prueba. Los controles funcionan: se pueden pulsar y recorrer con las flechas del teclado.</p>
+<div class="hoja">
+  <section class="op op-0"><h2>Actual</h2><p>3 px de relleno y 3 px entre opciones. Alto 38 px.</p>
+    <div class="a-segmentado" role="radiogroup" aria-label="Periodo, actual"><button type="button" role="radio" aria-checked="true">Mes</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Trimestre</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Año</button></div></section>
+  <section class="op op-a"><h2>A · Aire moderado</h2><p>6 px de relleno y 8 px entre opciones. Alto 44 px.</p>
+    <div class="a-segmentado" role="radiogroup" aria-label="Periodo, opción A"><button type="button" role="radio" aria-checked="true">Mes</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Trimestre</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Año</button></div></section>
+  <section class="op op-b"><h2>B · Aire amplio</h2><p>8 px de relleno, 12 px entre opciones y opciones más anchas. Alto 48 px.</p>
+    <div class="a-segmentado" role="radiogroup" aria-label="Periodo, opción B"><button type="button" role="radio" aria-checked="true">Mes</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Trimestre</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Año</button></div></section>
+  <section class="op op-c"><h2>C · Sin carril</h2><p>Sin el contenedor hundido: las opciones van sueltas sobre el lienzo, a 12 px. Alto 38 px.</p>
+    <div class="a-segmentado" role="radiogroup" aria-label="Periodo, opción C"><button type="button" role="radio" aria-checked="true">Mes</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Trimestre</button><button type="button" role="radio" aria-checked="false" tabindex="-1">Año</button></div></section>
+</div>
+</body>
+</html>
